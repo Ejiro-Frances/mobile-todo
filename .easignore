@@ -1,0 +1,19 @@
+# Ignore unnecessary files for EAS build
+node_modules
+.expo
+.expo-shared
+.git
+.gitignore
+npm-debug.log
+yarn-error.log
+android
+ios
+web-build
+dist
+build
+.env
+.env.local
+.env.development
+.env.production
+.vscode
+.DS_Store
